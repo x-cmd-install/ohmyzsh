@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.
+🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.
 
 [![x-cmd/install — ohmyzsh Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/ohmyzsh.svg)](https://x-cmd.com/install/ohmyzsh)
 
@@ -14,11 +14,11 @@ x install ohmyzsh
 
 ## Code insight
 
-Total: **58,504** lines of code across **434** files in the top 5 languages.
+Total: **58,521** lines of code across **434** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Zsh | 30,224 | 6,514 | 3,976 | 406 |
+| Zsh | 30,241 | 6,517 | 3,976 | 406 |
 | Json | 21,538 | 0 | 0 | 1 |
 | Bash | 3,205 | 486 | 350 | 2 |
 | Sh | 2,972 | 841 | 509 | 18 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 190,883 · **Forks**: 27,063 · **Open issues**: 5,112 · **Contributors**: 2,607
+- **Stars**: 190,877 · **Forks**: 27,037 · **Open issues**: 5,112 · **Contributors**: 2,608
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3869 · **Open PRs**: 76 · **Closed issues**: 5075 · **Open issues**: 37 · **Commits**: 8077
+- **Releases**: 0 · **Merged PRs**: 3870 · **Open PRs**: 77 · **Closed issues**: 5076 · **Open issues**: 36 · **Commits**: 8078
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 37 | 25 | 9 | 2 | 75 |
-| last60d | 2026-09-29 | 0 | 71 | 34 | 17 | 2 | 108 |
-| 90d | 2026-08-30 | 0 | 143 | 46 | 26 | 5 | 202 |
-| last180d | 2026-06-01 | 0 | 231 | 50 | 51 | 9 | 278 |
-| 360d | 2025-12-03 | 0 | 378 | 60 | 90 | 14 | 421 |
-| last720d | 2024-12-08 | 0 | 589 | 65 | 252 | 21 | 640 |
+| 30d | 2026-10-30 | 0 | 38 | 26 | 9 | 2 | 74 |
+| last60d | 2026-09-30 | 0 | 72 | 35 | 17 | 2 | 106 |
+| 90d | 2026-08-31 | 0 | 143 | 46 | 26 | 5 | 189 |
+| last180d | 2026-06-02 | 0 | 232 | 51 | 50 | 9 | 277 |
+| 360d | 2025-12-04 | 0 | 378 | 61 | 90 | 14 | 413 |
+| last720d | 2024-12-09 | 0 | 590 | 66 | 252 | 21 | 641 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ohmyzsh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:31:54Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:58:27Z._

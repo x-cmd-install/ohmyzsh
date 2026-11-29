@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.
+🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.
 
 [![x-cmd/install — ohmyzsh Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/ohmyzsh.svg?lang=zh)](https://x-cmd.com/install/ohmyzsh)
 
@@ -14,11 +14,11 @@ x install ohmyzsh
 
 ## 代码洞察
 
-合计: **58,504** 行代码（覆盖前 5 种语言、共 **434** 个文件）。
+合计: **58,521** 行代码（覆盖前 5 种语言、共 **434** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Zsh | 30,224 | 6,514 | 3,976 | 406 |
+| Zsh | 30,241 | 6,517 | 3,976 | 406 |
 | Json | 21,538 | 0 | 0 | 1 |
 | Bash | 3,205 | 486 | 350 | 2 |
 | Sh | 2,972 | 841 | 509 | 18 |
@@ -42,22 +42,22 @@ x install ohmyzsh
 
 ## 流行度
 
-- **Star**: 190,883 · **Fork**: 27,063 · **开放 issue**: 5,112 · **贡献者**: 2,607
+- **Star**: 190,877 · **Fork**: 27,037 · **开放 issue**: 5,112 · **贡献者**: 2,608
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 3869 · **开放 PR**: 76 · **已关闭 issue**: 5075 · **开放 issue**: 37 · **提交数**: 8077
+- **发布数**: 0 · **已合并 PR**: 3870 · **开放 PR**: 77 · **已关闭 issue**: 5076 · **开放 issue**: 36 · **提交数**: 8078
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 37 | 25 | 9 | 2 | 75 |
-| last60d | 2026-09-29 | 0 | 71 | 34 | 17 | 2 | 108 |
-| 90d | 2026-08-30 | 0 | 143 | 46 | 26 | 5 | 202 |
-| last180d | 2026-06-01 | 0 | 231 | 50 | 51 | 9 | 278 |
-| 360d | 2025-12-03 | 0 | 378 | 60 | 90 | 14 | 421 |
-| last720d | 2024-12-08 | 0 | 589 | 65 | 252 | 21 | 640 |
+| 30d | 2026-10-30 | 0 | 38 | 26 | 9 | 2 | 74 |
+| last60d | 2026-09-30 | 0 | 72 | 35 | 17 | 2 | 106 |
+| 90d | 2026-08-31 | 0 | 143 | 46 | 26 | 5 | 189 |
+| last180d | 2026-06-02 | 0 | 232 | 51 | 50 | 9 | 277 |
+| 360d | 2025-12-04 | 0 | 378 | 61 | 90 | 14 | 413 |
+| last720d | 2024-12-09 | 0 | 590 | 66 | 252 | 21 | 641 |
 
 ## 改进这些数据
 
@@ -68,4 +68,4 @@ ohmyzsh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T08:31:54Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T08:58:28Z._
