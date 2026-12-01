@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 190,930 · **Forks**: 27,037 · **Open issues**: 5,112 · **Contributors**: 2,609
+- **Stars**: 191,013 · **Forks**: 27,039 · **Open issues**: 5,112 · **Contributors**: 2,609
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3873 · **Open PRs**: 76 · **Closed issues**: 5076 · **Open issues**: 36 · **Commits**: 8081
+- **Releases**: 0 · **Merged PRs**: 3873 · **Open PRs**: 79 · **Closed issues**: 5076 · **Open issues**: 36 · **Commits**: 8081
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 41 | 25 | 9 | 2 | 77 |
-| last60d | 2026-10-01 | 0 | 75 | 34 | 17 | 2 | 109 |
-| 90d | 2026-09-01 | 0 | 146 | 45 | 26 | 5 | 192 |
-| last180d | 2026-06-03 | 0 | 235 | 50 | 50 | 9 | 280 |
-| 360d | 2025-12-05 | 0 | 381 | 60 | 90 | 14 | 416 |
-| last720d | 2024-12-10 | 0 | 591 | 65 | 252 | 21 | 644 |
+| 30d | 2026-11-01 | 0 | 38 | 26 | 8 | 2 | 77 |
+| last60d | 2026-10-02 | 0 | 74 | 37 | 17 | 2 | 109 |
+| 90d | 2026-09-02 | 0 | 146 | 48 | 26 | 5 | 192 |
+| last180d | 2026-06-04 | 0 | 233 | 53 | 50 | 9 | 280 |
+| 360d | 2025-12-06 | 0 | 380 | 63 | 90 | 14 | 416 |
+| last720d | 2024-12-11 | 0 | 591 | 68 | 251 | 21 | 644 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ohmyzsh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:51:02Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:28:29Z._
