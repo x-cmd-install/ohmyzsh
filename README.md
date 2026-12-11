@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Signed-Releases** (-1/10) — no releases found
+- **Vulnerabilities** (0/10) — 73 existing vulnerabilities detected
 
 ## Source
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 191,208 · **Forks**: 27,025 · **Open issues**: 5,115 · **Contributors**: 2,620
+- **Stars**: 191,241 · **Forks**: 27,024 · **Open issues**: 5,115 · **Contributors**: 2,621
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3913 · **Open PRs**: 56 · **Closed issues**: 5083 · **Open issues**: 32 · **Commits**: 8118
+- **Releases**: 0 · **Merged PRs**: 3914 · **Open PRs**: 58 · **Closed issues**: 5083 · **Open issues**: 32 · **Commits**: 8119
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 57 | 15 | 7 | 3 | 108 |
-| last60d | 2026-10-11 | 0 | 84 | 23 | 15 | 3 | 127 |
-| 90d | 2026-09-11 | 0 | 135 | 30 | 26 | 3 | 197 |
-| last180d | 2026-06-13 | 0 | 256 | 37 | 51 | 9 | 309 |
-| 360d | 2025-12-15 | 0 | 404 | 45 | 90 | 15 | 447 |
-| last720d | 2024-12-20 | 0 | 620 | 49 | 249 | 21 | 679 |
+| 30d | 2026-11-11 | 0 | 57 | 17 | 6 | 3 | 109 |
+| last60d | 2026-10-12 | 0 | 85 | 25 | 15 | 3 | 128 |
+| 90d | 2026-09-12 | 0 | 134 | 32 | 26 | 3 | 198 |
+| last180d | 2026-06-14 | 0 | 255 | 39 | 50 | 9 | 310 |
+| 360d | 2025-12-16 | 0 | 404 | 47 | 90 | 15 | 448 |
+| last720d | 2024-12-21 | 0 | 621 | 51 | 249 | 21 | 680 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ohmyzsh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:09:08Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T17:04:56Z._
