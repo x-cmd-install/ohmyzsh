@@ -14,11 +14,11 @@ x install ohmyzsh
 
 ## Code insight
 
-Total: **58,819** lines of code across **438** files in the top 5 languages.
+Total: **58,830** lines of code across **438** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Zsh | 30,525 | 6,545 | 4,003 | 410 |
+| Zsh | 30,536 | 6,547 | 4,005 | 410 |
 | Json | 21,538 | 0 | 0 | 1 |
 | Bash | 3,205 | 486 | 350 | 2 |
 | Sh | 2,986 | 846 | 509 | 18 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 191,247 · **Forks**: 26,857 · **Open issues**: 5,115 · **Contributors**: 2,630
+- **Stars**: 191,270 · **Forks**: 26,496 · **Open issues**: 5,115 · **Contributors**: 2,636
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3932 · **Open PRs**: 50 · **Closed issues**: 5085 · **Open issues**: 30 · **Commits**: 8137
+- **Releases**: 0 · **Merged PRs**: 3934 · **Open PRs**: 48 · **Closed issues**: 5087 · **Open issues**: 28 · **Commits**: 8139
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 68 | 13 | 5 | 3 | 123 |
-| last60d | 2026-10-17 | 0 | 94 | 16 | 14 | 3 | 139 |
-| 90d | 2026-09-17 | 0 | 147 | 26 | 24 | 3 | 195 |
-| last180d | 2026-06-19 | 0 | 268 | 32 | 48 | 9 | 328 |
-| 360d | 2025-12-21 | 0 | 418 | 41 | 91 | 14 | 460 |
-| last720d | 2024-12-26 | 0 | 635 | 44 | 248 | 19 | 696 |
+| 30d | 2026-11-17 | 0 | 66 | 12 | 6 | 2 | 125 |
+| last60d | 2026-10-18 | 0 | 94 | 15 | 15 | 2 | 141 |
+| 90d | 2026-09-18 | 0 | 147 | 24 | 24 | 2 | 197 |
+| last180d | 2026-06-20 | 0 | 270 | 30 | 50 | 7 | 330 |
+| 360d | 2025-12-22 | 0 | 420 | 39 | 93 | 12 | 462 |
+| last720d | 2024-12-27 | 0 | 636 | 42 | 248 | 17 | 698 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ohmyzsh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:38:32Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:43:41Z._
