@@ -1,0 +1,152 @@
+about:
+  description: "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home."
+  license: MIT
+  homepage: https://ohmyz.sh
+  head: 0893db3
+  archived: false
+  latestVersion: ""
+  latestRelease: ""
+  latestPrerelease: ""
+  collectedAt: 2026-12-22T07:26:43Z
+timeline:
+  created: 2009-08-28
+  lastCommit: 2026-12-21
+  lastVersion: 
+  lastRelease: 
+  lastPrerelease: 
+popularity:
+  star: 191480
+  watcher: 2705
+  fork: 26505
+  release: 0
+  contributor: 2636
+  pullRequest: 8580
+  issue: 5117
+language:
+  Shell: 2149467
+  Python: 23800
+  Makefile: 1298
+totalBytes: 2174565
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 0
+    mergedPR: 63
+    openPR: 19
+    closedIssue: 7
+    openIssue: 2
+    commit: 92
+  last60d:
+    since: 2026-10-23
+    release: 0
+    mergedPR: 96
+    openPR: 23
+    closedIssue: 16
+    openIssue: 2
+    commit: 142
+  last90d:
+    since: 2026-09-23
+    release: 0
+    mergedPR: 141
+    openPR: 32
+    closedIssue: 24
+    openIssue: 2
+    commit: 191
+  last180d:
+    since: 2026-06-25
+    release: 0
+    mergedPR: 269
+    openPR: 38
+    closedIssue: 50
+    openIssue: 7
+    commit: 331
+  last360d:
+    since: 2025-12-27
+    release: 0
+    mergedPR: 423
+    openPR: 47
+    closedIssue: 94
+    openIssue: 12
+    commit: 466
+  last720d:
+    since: 2025-01-01
+    release: 0
+    mergedPR: 639
+    openPR: 50
+    closedIssue: 246
+    openIssue: 17
+    commit: 701
+total:
+  release: 0
+  mergedPR: 3939
+  openPR: 56
+  closedIssue: 5089
+  openIssue: 28
+  commit: 8144
+---
+path: /home/runner/.x-repo/github.com/ohmyzsh/ohmyzsh
+collectedAt: 2026-12-22T07:26:44Z
+loc:
+  Zsh:
+    code: 30542
+    comments: 6548
+    blanks: 4006
+    files: 410
+  Json:
+    code: 21538
+    comments: 0
+    blanks: 0
+    files: 1
+  Bash:
+    code: 3205
+    comments: 486
+    blanks: 350
+    files: 2
+  Sh:
+    code: 2986
+    comments: 846
+    blanks: 509
+    files: 18
+  Python:
+    code: 500
+    comments: 100
+    blanks: 99
+    files: 7
+  AsciiDoc:
+    code: 30
+    comments: 0
+    blanks: 10
+    files: 1
+  Makefile:
+    code: 30
+    comments: 0
+    blanks: 5
+    files: 1
+  Bitbake:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 2
+  Svg:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 2
+  Markdown:
+    code: 0
+    comments: 11913
+    blanks: 4587
+    files: 399
+  Text:
+    code: 0
+    comments: 4035
+    blanks: 137
+    files: 4
+total:
+  code: 59579
+  comments: 23992
+  blanks: 9733
+  files: 847
+---
+
+---
