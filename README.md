@@ -24,6 +24,16 @@ Total: **58,847** lines of code across **438** files in the top 5 languages.
 | Sh | 2,986 | 846 | 509 | 18 |
 | Python | 500 | 100 | 99 | 7 |
 
+## OpenSSF Scorecard
+
+Overall score: **7.4 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (2/10) — badge detected: InProgress
+- **Vulnerabilities** (0/10) — 73 existing vulnerabilities detected
+
 ## Source
 
 - **Upstream**: <https://github.com/ohmyzsh/ohmyzsh>
@@ -32,22 +42,22 @@ Total: **58,847** lines of code across **438** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 191,701 · **Forks**: 26,467 · **Open issues**: 5,119 · **Contributors**: 2,638
+- **Stars**: 191,748 · **Forks**: 26,465 · **Open issues**: 5,119 · **Contributors**: 2,638
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3942 · **Open PRs**: 73 · **Closed issues**: 5089 · **Open issues**: 30 · **Commits**: 8147
+- **Releases**: 0 · **Merged PRs**: 3948 · **Open PRs**: 74 · **Closed issues**: 5090 · **Open issues**: 29 · **Commits**: 8153
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 43 | 33 | 3 | 4 | 95 |
-| last60d | 2026-10-28 | 0 | 90 | 41 | 13 | 4 | 145 |
-| 90d | 2026-09-28 | 0 | 135 | 48 | 22 | 4 | 194 |
-| last180d | 2026-06-30 | 0 | 270 | 55 | 48 | 9 | 334 |
-| 360d | 2026-01-01 | 0 | 424 | 64 | 94 | 14 | 469 |
-| last720d | 2025-01-06 | 0 | 638 | 67 | 243 | 19 | 704 |
+| 30d | 2026-11-28 | 0 | 43 | 34 | 4 | 2 | 52 |
+| last60d | 2026-10-29 | 0 | 96 | 42 | 14 | 3 | 149 |
+| 90d | 2026-09-29 | 0 | 134 | 48 | 22 | 3 | 185 |
+| last180d | 2026-07-01 | 0 | 274 | 56 | 49 | 8 | 336 |
+| 360d | 2026-01-02 | 0 | 430 | 65 | 95 | 13 | 471 |
+| last720d | 2025-01-07 | 0 | 643 | 68 | 242 | 18 | 710 |
 
 ## Improve this data
 
@@ -58,4 +68,4 @@ Install metadata for ohmyzsh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:46:07Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:28:33Z._
