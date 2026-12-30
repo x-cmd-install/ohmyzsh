@@ -14,11 +14,11 @@ x install ohmyzsh
 
 ## Code insight
 
-Total: **58,892** lines of code across **438** files in the top 5 languages.
+Total: **58,919** lines of code across **438** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Zsh | 30,592 | 6,555 | 4,010 | 410 |
+| Zsh | 30,619 | 6,558 | 4,012 | 410 |
 | Json | 21,538 | 0 | 0 | 1 |
 | Bash | 3,205 | 486 | 350 | 2 |
 | Sh | 2,992 | 846 | 509 | 18 |
@@ -26,13 +26,13 @@ Total: **58,892** lines of code across **438** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.4 / 10**
+Overall score: **7.3 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **SAST** (3/10) — SAST tool is not run on all commits -- score normalized to 3
+- **Signed-Releases** (-1/10) — no releases found
 
 ## Source
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 191,794 · **Forks**: 26,470 · **Open issues**: 5,121 · **Contributors**: 2,642
+- **Stars**: 191,821 · **Forks**: 26,469 · **Open issues**: 5,121 · **Contributors**: 2,647
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3956 · **Open PRs**: 75 · **Closed issues**: 5091 · **Open issues**: 30 · **Commits**: 8161
+- **Releases**: 0 · **Merged PRs**: 3968 · **Open PRs**: 81 · **Closed issues**: 5092 · **Open issues**: 29 · **Commits**: 8173
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 48 | 35 | 4 | 4 | 60 |
-| last60d | 2026-10-30 | 0 | 104 | 43 | 14 | 5 | 157 |
-| 90d | 2026-09-30 | 0 | 142 | 49 | 22 | 5 | 193 |
-| last180d | 2026-07-02 | 0 | 280 | 57 | 49 | 10 | 344 |
-| 360d | 2026-01-03 | 0 | 438 | 66 | 95 | 15 | 479 |
-| last720d | 2025-01-08 | 0 | 651 | 69 | 243 | 19 | 718 |
+| 30d | 2026-11-30 | 0 | 60 | 41 | 5 | 3 | 72 |
+| last60d | 2026-10-31 | 0 | 116 | 49 | 15 | 4 | 169 |
+| 90d | 2026-10-01 | 0 | 154 | 55 | 23 | 4 | 205 |
+| last180d | 2026-07-03 | 0 | 291 | 63 | 49 | 9 | 356 |
+| 360d | 2026-01-04 | 0 | 449 | 72 | 96 | 14 | 491 |
+| last720d | 2025-01-09 | 0 | 662 | 75 | 243 | 18 | 729 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for ohmyzsh lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:55:30Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:24:05Z._
