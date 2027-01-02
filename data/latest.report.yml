@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:42:34Z
+  collectedAt: 2027-01-02T07:22:42Z
 timeline:
   created: 2009-08-28
   lastCommit: 2026-12-31
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 191893
+  star: 191927
   watcher: 2709
-  fork: 26466
+  fork: 26473
   release: 0
   contributor: 2653
-  pullRequest: 8648
+  pullRequest: 8665
   issue: 5121
 language:
   Shell: 2154309
@@ -29,63 +29,63 @@ language:
 totalBytes: 2179407
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 62
-    openPR: 38
+    mergedPR: 61
+    openPR: 55
     closedIssue: 7
     openIssue: 1
     commit: 79
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 119
-    openPR: 45
+    mergedPR: 118
+    openPR: 61
     closedIssue: 15
     openIssue: 2
     commit: 176
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 160
-    openPR: 53
+    mergedPR: 157
+    openPR: 70
     closedIssue: 25
     openIssue: 2
     commit: 212
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 295
-    openPR: 61
+    mergedPR: 294
+    openPR: 78
     closedIssue: 51
     openIssue: 6
     commit: 363
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 454
-    openPR: 70
-    closedIssue: 98
+    openPR: 87
+    closedIssue: 97
     openIssue: 12
     commit: 498
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 667
-    openPR: 73
+    openPR: 90
     closedIssue: 244
     openIssue: 16
     commit: 734
 total:
   release: 0
   mergedPR: 3975
-  openPR: 79
+  openPR: 96
   closedIssue: 5094
   openIssue: 27
   commit: 8180
 ---
 path: /home/runner/.x-repo/github.com/ohmyzsh/ohmyzsh
-collectedAt: 2027-01-01T07:42:36Z
+collectedAt: 2027-01-02T07:22:46Z
 loc:
   Zsh:
     code: 30646
